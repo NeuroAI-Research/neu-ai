@@ -66,9 +66,9 @@ I trained in physics and have since worked as a software developer.
 
 ## Professional Experience
 
-<div class="entry"><div><span>Frontline Industrial Software</span><span>2022 – 2025</span></div><div><span>Software Developer</span><span>Singapore</span></div></div>
+<div class="entry"><div><span>(Failed) Startup Ventures</span><span>2022 – 2025</span></div><div><span>Software Developer</span><span>Singapore</span></div></div>
 
-- Developed software products for industrial clients, applying:
+- Built multiple software products and prototypes, applying:
     - large language models for content generation
     - vector embeddings and similarity search
     - automatic differentiation and stochastic gradient descent (Adam)
